@@ -1,48 +1,48 @@
 {
   "url": "https://webdriver.io/",
   "requestedUrl": "https://webdriver.io/",
-  "timestamp": 1794733049170,
+  "timestamp": 1796051630853,
   "ranks": {
-    "hundos": 7,
+    "hundos": 6,
     "performance": 7,
     "accessibility": 6,
-    "cumulative": 7
+    "cumulative": 6
   },
   "lighthouse": {
     "version": "11.7.1",
-    "performance": 0.93,
+    "performance": 0.85,
     "accessibility": 0.89,
     "bestPractices": 0.96,
-    "seo": 0.9,
-    "total": 368
+    "seo": 0.88,
+    "total": 358
   },
-  "firstContentfulPaint": 1298.9185,
-  "firstMeaningfulPaint": 1298.9185,
-  "speedIndex": 4375.891146635727,
-  "largestContentfulPaint": 2193.202,
-  "totalBlockingTime": 201,
+  "firstContentfulPaint": 1398.28128,
+  "firstMeaningfulPaint": 1398.28128,
+  "speedIndex": 6693.563867081833,
+  "largestContentfulPaint": 2317.70462,
+  "totalBlockingTime": 304.5,
   "cumulativeLayoutShift": 0.027571516967052494,
-  "timeToInteractive": 12349.820500000013,
-  "maxPotentialFirstInputDelay": 313,
-  "timeToFirstByte": 12.546000000000006,
+  "timeToInteractive": 20014.99626,
+  "maxPotentialFirstInputDelay": 380,
+  "timeToFirstByte": 32.855999999999995,
   "weight": {
-    "summary": "74 requests • 3.5 MiB",
-    "total": 3646456,
-    "image": 2921812,
-    "imageCount": 47,
-    "script": 500420,
+    "summary": "171 requests • 8.7 MiB",
+    "total": 9149748,
+    "image": 8416446,
+    "imageCount": 144,
+    "script": 500402,
     "scriptCount": 7,
     "document": 17902,
-    "font": 89153,
+    "font": 89171,
     "fontCount": 2,
-    "stylesheet": 57673,
+    "stylesheet": 57624,
     "stylesheetCount": 1,
-    "thirdParty": 4478,
+    "thirdParty": 5507761,
     "thirdPartyCount": 2
   },
   "run": {
     "number": 1,
-    "total": 3
+    "total": 2
   },
   "sidequests": {
     "-weight.total": 10,
@@ -56,12 +56,12 @@
     "-weight.font": 5,
     "+weight.font": 3,
     "+weight.fontCount": 5,
-    "-timeToFirstByte": 5,
-    "-totalBlockingTime": 4,
-    "-largestContentfulPaint": 5
+    "-timeToFirstByte": 3,
+    "-totalBlockingTime": 5,
+    "-largestContentfulPaint": 6
   },
   "axe": {
-    "passes": 2051,
+    "passes": 2731,
     "violations": 53
   }
 }

@@ -1,47 +1,47 @@
 {
   "url": "https://istanbul.js.org/",
   "requestedUrl": "https://istanbul.js.org/",
-  "timestamp": 1794733111708,
+  "timestamp": 1796051612851,
   "ranks": {
-    "hundos": 6,
-    "performance": 5,
+    "hundos": 7,
+    "performance": 8,
     "accessibility": 7,
-    "cumulative": 6
+    "cumulative": 7
   },
   "lighthouse": {
     "version": "11.7.1",
-    "performance": 0.96,
+    "performance": 0.83,
     "accessibility": 0.86,
     "bestPractices": 0.96,
     "seo": 0.92,
-    "total": 370
+    "total": 357
   },
-  "firstContentfulPaint": 1576.9170000000001,
-  "firstMeaningfulPaint": 1576.9170000000001,
-  "speedIndex": 1576.9170000000001,
-  "largestContentfulPaint": 2580.3660000000004,
-  "totalBlockingTime": 61,
+  "firstContentfulPaint": 1638.5594999999998,
+  "firstMeaningfulPaint": 1638.5594999999998,
+  "speedIndex": 1638.5594999999998,
+  "largestContentfulPaint": 4559.9105,
+  "totalBlockingTime": 70,
   "cumulativeLayoutShift": 0,
-  "timeToInteractive": 4258.076,
-  "maxPotentialFirstInputDelay": 172,
-  "timeToFirstByte": 29.757000000000005,
+  "timeToInteractive": 4407.2045,
+  "maxPotentialFirstInputDelay": 190,
+  "timeToFirstByte": 111.716,
   "weight": {
     "summary": "11 requests • 557.3 KiB",
-    "total": 570681,
-    "image": 230173,
+    "total": 570648,
+    "image": 230235,
     "imageCount": 4,
-    "script": 329656,
+    "script": 329531,
     "scriptCount": 4,
     "document": 9248,
     "font": 0,
     "fontCount": 0,
-    "stylesheet": 1604,
+    "stylesheet": 1634,
     "stylesheetCount": 1,
-    "thirdParty": 6240,
+    "thirdParty": 6214,
     "thirdPartyCount": 3
   },
   "run": {
-    "number": 2,
+    "number": 1,
     "total": 3
   },
   "sidequests": {
@@ -51,17 +51,17 @@
     "+weight.document": 5,
     "-weight.script": 8,
     "+weight.script": 2,
-    "-weight.image": 7,
-    "+weight.image": 4,
+    "-weight.image": 8,
+    "+weight.image": 3,
     "-weight.font": 1,
     "+weight.font": 8,
     "+weight.fontCount": 7,
-    "-timeToFirstByte": 8,
-    "-totalBlockingTime": 2,
-    "-largestContentfulPaint": 6
+    "-timeToFirstByte": 9,
+    "-totalBlockingTime": 3,
+    "-largestContentfulPaint": 9
   },
   "axe": {
-    "passes": 160,
+    "passes": 166,
     "violations": 12
   }
 }

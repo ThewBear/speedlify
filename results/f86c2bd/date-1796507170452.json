@@ -1,47 +1,47 @@
 {
   "url": "https://webdriver.io/",
   "requestedUrl": "https://webdriver.io/",
-  "timestamp": 1795204318518,
+  "timestamp": 1796507699387,
   "ranks": {
     "hundos": 7,
-    "performance": 8,
+    "performance": 10,
     "accessibility": 6,
     "cumulative": 7
   },
   "lighthouse": {
     "version": "11.7.1",
-    "performance": 0.83,
+    "performance": 0.73,
     "accessibility": 0.89,
     "bestPractices": 0.96,
     "seo": 0.88,
-    "total": 356
+    "total": 346
   },
-  "firstContentfulPaint": 1564.6831999999995,
-  "firstMeaningfulPaint": 1564.6831999999995,
-  "speedIndex": 5445.083983429288,
-  "largestContentfulPaint": 2414.5838999999996,
-  "totalBlockingTime": 210,
-  "cumulativeLayoutShift": 0.15521682983231952,
-  "timeToInteractive": 20042.6527,
-  "maxPotentialFirstInputDelay": 330,
-  "timeToFirstByte": 11.415999999999997,
+  "firstContentfulPaint": 1317.91908,
+  "firstMeaningfulPaint": 2638.9668399999996,
+  "speedIndex": 5513.630069591883,
+  "largestContentfulPaint": 4691.93816,
+  "totalBlockingTime": 260,
+  "cumulativeLayoutShift": 0.027571516967052494,
+  "timeToInteractive": 20654.28196,
+  "maxPotentialFirstInputDelay": 365,
+  "timeToFirstByte": 23.565000000000005,
   "weight": {
     "summary": "171 requests • 8.7 MiB",
-    "total": 9149062,
-    "image": 8415764,
+    "total": 9149247,
+    "image": 8414805,
     "imageCount": 144,
-    "script": 500362,
+    "script": 500867,
     "scriptCount": 7,
-    "document": 17902,
-    "font": 89176,
+    "document": 17901,
+    "font": 89123,
     "fontCount": 2,
-    "stylesheet": 57615,
+    "stylesheet": 57619,
     "stylesheetCount": 1,
-    "thirdParty": 5507556,
+    "thirdParty": 5507413,
     "thirdPartyCount": 2
   },
   "run": {
-    "number": 1,
+    "number": 3,
     "total": 3
   },
   "sidequests": {
@@ -56,12 +56,12 @@
     "-weight.font": 5,
     "+weight.font": 3,
     "+weight.fontCount": 5,
-    "-timeToFirstByte": 2,
+    "-timeToFirstByte": 3,
     "-totalBlockingTime": 5,
-    "-largestContentfulPaint": 5
+    "-largestContentfulPaint": 9
   },
   "axe": {
-    "passes": 2731,
+    "passes": 2732,
     "violations": 53
   }
 }

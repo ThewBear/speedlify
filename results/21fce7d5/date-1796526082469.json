@@ -1,48 +1,48 @@
 {
   "url": "https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81",
   "requestedUrl": "https://th.wikipedia.org/",
-  "timestamp": 1795223956612,
+  "timestamp": 1796527815113,
   "ranks": {
     "hundos": 1,
     "performance": 1,
-    "accessibility": 8,
+    "accessibility": 4,
     "cumulative": 1
   },
   "lighthouse": {
     "version": "11.7.1",
     "performance": 1,
-    "accessibility": 0.84,
+    "accessibility": 0.92,
     "bestPractices": 0.74,
-    "seo": 0.83,
-    "total": 341
+    "seo": 0.9,
+    "total": 356
   },
-  "firstContentfulPaint": 1250.143,
-  "firstMeaningfulPaint": 1250.143,
-  "speedIndex": 1375.831591627428,
-  "largestContentfulPaint": 1371.4038,
-  "totalBlockingTime": 3.5,
+  "firstContentfulPaint": 1342.4450000000002,
+  "firstMeaningfulPaint": 1342.4450000000002,
+  "speedIndex": 1342.4450000000002,
+  "largestContentfulPaint": 1351.4450000000002,
+  "totalBlockingTime": 25,
   "cumulativeLayoutShift": 0,
-  "timeToInteractive": 2669.1318,
-  "maxPotentialFirstInputDelay": 57,
-  "timeToFirstByte": 7.127,
+  "timeToInteractive": 3361.945,
+  "maxPotentialFirstInputDelay": 71,
+  "timeToFirstByte": 2.3110000000000004,
   "weight": {
-    "summary": "30 requests • 464.5 KiB",
-    "total": 475654,
-    "image": 123016,
-    "imageCount": 18,
-    "script": 265752,
+    "summary": "29 requests • 441.2 KiB",
+    "total": 451815,
+    "image": 95705,
+    "imageCount": 17,
+    "script": 268805,
     "scriptCount": 6,
-    "document": 58848,
+    "document": 59143,
     "font": 0,
     "fontCount": 0,
-    "stylesheet": 25512,
+    "stylesheet": 25578,
     "stylesheetCount": 3,
-    "thirdParty": 108716,
+    "thirdParty": 82282,
     "thirdPartyCount": 1
   },
   "run": {
     "number": 2,
-    "total": 3
+    "total": 2
   },
   "sidequests": {
     "-weight.total": 1,
@@ -51,17 +51,17 @@
     "+weight.document": 9,
     "-weight.script": 2,
     "+weight.script": 14,
-    "-weight.image": 5,
-    "+weight.image": 10,
+    "-weight.image": 4,
+    "+weight.image": 11,
     "-weight.font": 1,
-    "+weight.font": 13,
-    "+weight.fontCount": 9,
+    "+weight.font": 14,
+    "+weight.fontCount": 10,
     "-timeToFirstByte": 1,
     "-totalBlockingTime": 1,
     "-largestContentfulPaint": 1
   },
   "axe": {
-    "passes": 2082,
-    "violations": 8
+    "passes": 2116,
+    "violations": 6
   }
 }

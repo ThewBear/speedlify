@@ -1,0 +1,67 @@
+{
+  "url": "https://webhint.io/",
+  "requestedUrl": "https://webhint.io/",
+  "timestamp": 1796703915515,
+  "ranks": {
+    "hundos": 2,
+    "performance": 4,
+    "accessibility": 3,
+    "cumulative": 2
+  },
+  "lighthouse": {
+    "version": "11.7.1",
+    "performance": 0.99,
+    "accessibility": 1,
+    "bestPractices": 1,
+    "seo": 1,
+    "total": 399
+  },
+  "firstContentfulPaint": 1514.0805,
+  "firstMeaningfulPaint": 1514.0805,
+  "speedIndex": 1514.0805,
+  "largestContentfulPaint": 2014.3765,
+  "totalBlockingTime": 0,
+  "cumulativeLayoutShift": 0,
+  "timeToInteractive": 1514.0805,
+  "maxPotentialFirstInputDelay": 47.00000000000023,
+  "timeToFirstByte": 3.022000000000002,
+  "weight": {
+    "summary": "19 requests • 167.4 KiB",
+    "total": 171458,
+    "image": 35663,
+    "imageCount": 9,
+    "script": 42827,
+    "scriptCount": 2,
+    "document": 6517,
+    "font": 72482,
+    "fontCount": 4,
+    "stylesheet": 13969,
+    "stylesheetCount": 3,
+    "thirdParty": 46810,
+    "thirdPartyCount": 1
+  },
+  "run": {
+    "number": 3,
+    "total": 3
+  },
+  "sidequests": {
+    "-weight.total": 3,
+    "+weight.total": 8,
+    "-weight.document": 5,
+    "+weight.document": 6,
+    "-weight.script": 2,
+    "+weight.script": 8,
+    "-weight.image": 3,
+    "+weight.image": 8,
+    "-weight.font": 3,
+    "+weight.font": 5,
+    "+weight.fontCount": 3,
+    "-timeToFirstByte": 1,
+    "-totalBlockingTime": 1,
+    "-largestContentfulPaint": 4
+  },
+  "axe": {
+    "passes": 412,
+    "violations": 1
+  }
+}

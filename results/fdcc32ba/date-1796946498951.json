@@ -1,0 +1,66 @@
+{
+  "url": "https://www.sanook.com/",
+  "requestedUrl": "https://www.sanook.com/",
+  "timestamp": 1796947756002,
+  "ranks": {
+    "hundos": 13,
+    "performance": 11,
+    "accessibility": 1,
+    "cumulative": 13
+  },
+  "lighthouse": {
+    "version": "11.7.1",
+    "performance": 0.3,
+    "accessibility": 1,
+    "bestPractices": 0.33,
+    "seo": 0.91,
+    "total": 254
+  },
+  "firstContentfulPaint": 3074.6147200000005,
+  "firstMeaningfulPaint": 3074.6147200000005,
+  "speedIndex": 43482.84182617178,
+  "largestContentfulPaint": 12393.47946,
+  "totalBlockingTime": 4754.5774799999745,
+  "cumulativeLayoutShift": 0.013252053285773975,
+  "timeToInteractive": 97185.88528314375,
+  "maxPotentialFirstInputDelay": 370,
+  "timeToFirstByte": 1250.736,
+  "weight": {
+    "summary": "4145 requests • 12.6 MiB",
+    "total": 13231822,
+    "image": 5842693,
+    "imageCount": 1227,
+    "script": 4862316,
+    "scriptCount": 256,
+    "document": 800684,
+    "font": 307444,
+    "fontCount": 7,
+    "stylesheet": 16360,
+    "stylesheetCount": 2,
+    "thirdParty": 13172997,
+    "thirdPartyCount": 240
+  },
+  "run": {
+    "number": 1,
+    "total": 3
+  },
+  "sidequests": {
+    "-weight.total": 15,
+    "+weight.total": 1,
+    "-weight.document": 15,
+    "+weight.document": 1,
+    "-weight.script": 15,
+    "+weight.script": 1,
+    "-weight.image": 13,
+    "+weight.image": 2,
+    "-weight.font": 9,
+    "+weight.font": 5,
+    "+weight.fontCount": 4,
+    "-timeToFirstByte": 15,
+    "-totalBlockingTime": 12,
+    "-largestContentfulPaint": 11
+  },
+  "axe": {
+    "error": "{\"name\":\"TimeoutError\"}"
+  }
+}

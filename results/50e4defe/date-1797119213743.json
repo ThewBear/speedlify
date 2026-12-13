@@ -1,11 +1,11 @@
 {
   "url": "https://mochajs.org/",
   "requestedUrl": "https://mochajs.org/",
-  "timestamp": 1795791086083,
+  "timestamp": 1797119838599,
   "ranks": {
     "hundos": 3,
-    "performance": 2,
-    "accessibility": 1,
+    "performance": 3,
+    "accessibility": 2,
     "cumulative": 3
   },
   "lighthouse": {
@@ -16,28 +16,28 @@
     "seo": 0.9,
     "total": 386
   },
-  "firstContentfulPaint": 1021.8958,
-  "firstMeaningfulPaint": 1021.8958,
-  "speedIndex": 1021.8958,
-  "largestContentfulPaint": 1808.6064000000003,
+  "firstContentfulPaint": 941.7920399999998,
+  "firstMeaningfulPaint": 941.7920399999998,
+  "speedIndex": 1012.815430955271,
+  "largestContentfulPaint": 1903.9467199999997,
   "totalBlockingTime": 0,
   "cumulativeLayoutShift": 0,
-  "timeToInteractive": 1021.8958,
-  "maxPotentialFirstInputDelay": 16,
-  "timeToFirstByte": 20.426000000000002,
+  "timeToInteractive": 962.2920399999998,
+  "maxPotentialFirstInputDelay": 84,
+  "timeToFirstByte": 37.732,
   "weight": {
-    "summary": "105 requests • 266.9 KiB",
-    "total": 273262,
-    "image": 175430,
-    "imageCount": 92,
-    "script": 72031,
+    "summary": "106 requests • 271.1 KiB",
+    "total": 277627,
+    "image": 178778,
+    "imageCount": 93,
+    "script": 72981,
     "scriptCount": 8,
-    "document": 12203,
+    "document": 12253,
     "font": 0,
     "fontCount": 0,
-    "stylesheet": 13081,
+    "stylesheet": 13099,
     "stylesheetCount": 2,
-    "thirdParty": 214203,
+    "thirdParty": 218515,
     "thirdPartyCount": 4
   },
   "run": {
@@ -56,12 +56,12 @@
     "-weight.font": 1,
     "+weight.font": 8,
     "+weight.fontCount": 7,
-    "-timeToFirstByte": 4,
+    "-timeToFirstByte": 7,
     "-totalBlockingTime": 1,
     "-largestContentfulPaint": 3
   },
   "axe": {
-    "passes": 1054,
+    "passes": 1060,
     "violations": 1
   }
 }

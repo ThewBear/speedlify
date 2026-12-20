@@ -1,47 +1,47 @@
 {
   "url": "https://istanbul.js.org/",
   "requestedUrl": "https://istanbul.js.org/",
-  "timestamp": 1796507598503,
+  "timestamp": 1797808509893,
   "ranks": {
-    "hundos": 5,
-    "performance": 5,
+    "hundos": 6,
+    "performance": 7,
     "accessibility": 7,
-    "cumulative": 5
+    "cumulative": 6
   },
   "lighthouse": {
     "version": "11.7.1",
-    "performance": 0.96,
+    "performance": 0.83,
     "accessibility": 0.86,
-    "bestPractices": 0.96,
+    "bestPractices": 1,
     "seo": 0.92,
-    "total": 370
+    "total": 361
   },
-  "firstContentfulPaint": 1598.6045,
-  "firstMeaningfulPaint": 1598.6045,
-  "speedIndex": 1598.6045,
-  "largestContentfulPaint": 2638.6085000000003,
-  "totalBlockingTime": 71.5,
-  "cumulativeLayoutShift": 0.04181389271081311,
-  "timeToInteractive": 4341.1985,
-  "maxPotentialFirstInputDelay": 193,
-  "timeToFirstByte": 93.71100000000001,
+  "firstContentfulPaint": 1609.4535,
+  "firstMeaningfulPaint": 1609.4535,
+  "speedIndex": 1609.4535,
+  "largestContentfulPaint": 4478.8625,
+  "totalBlockingTime": 102,
+  "cumulativeLayoutShift": 0,
+  "timeToInteractive": 4328.7705000000005,
+  "maxPotentialFirstInputDelay": 254,
+  "timeToFirstByte": 31.742000000000004,
   "weight": {
     "summary": "11 requests • 557.4 KiB",
-    "total": 570796,
-    "image": 230143,
+    "total": 570751,
+    "image": 230129,
     "imageCount": 4,
-    "script": 329802,
+    "script": 329484,
     "scriptCount": 4,
-    "document": 9244,
+    "document": 9247,
     "font": 0,
     "fontCount": 0,
-    "stylesheet": 1607,
+    "stylesheet": 1891,
     "stylesheetCount": 1,
-    "thirdParty": 6257,
+    "thirdParty": 6262,
     "thirdPartyCount": 3
   },
   "run": {
-    "number": 2,
+    "number": 3,
     "total": 3
   },
   "sidequests": {
@@ -56,9 +56,9 @@
     "-weight.font": 1,
     "+weight.font": 8,
     "+weight.fontCount": 7,
-    "-timeToFirstByte": 9,
-    "-totalBlockingTime": 3,
-    "-largestContentfulPaint": 5
+    "-timeToFirstByte": 5,
+    "-totalBlockingTime": 2,
+    "-largestContentfulPaint": 9
   },
   "axe": {
     "passes": 166,

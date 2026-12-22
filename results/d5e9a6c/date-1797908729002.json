@@ -1,0 +1,67 @@
+{
+  "url": "https://x.com/",
+  "requestedUrl": "https://twitter.com/",
+  "timestamp": 1797909988704,
+  "ranks": {
+    "hundos": 6,
+    "performance": 5,
+    "accessibility": 3,
+    "cumulative": 6
+  },
+  "lighthouse": {
+    "version": "11.7.1",
+    "performance": 0.43,
+    "accessibility": 0.92,
+    "bestPractices": 0.78,
+    "seo": 0.88,
+    "total": 301
+  },
+  "firstContentfulPaint": 5576.4019,
+  "firstMeaningfulPaint": 7001.401900000001,
+  "speedIndex": 6870.821741437992,
+  "largestContentfulPaint": 9251.4019,
+  "totalBlockingTime": 634,
+  "cumulativeLayoutShift": 0,
+  "timeToInteractive": 11759.0511,
+  "maxPotentialFirstInputDelay": 539.5,
+  "timeToFirstByte": 10.297,
+  "weight": {
+    "summary": "41 requests • 1.6 MiB",
+    "total": 1676117,
+    "image": 0,
+    "imageCount": 3,
+    "script": 1469240,
+    "scriptCount": 21,
+    "document": 11726,
+    "font": 85831,
+    "fontCount": 3,
+    "stylesheet": 88623,
+    "stylesheetCount": 1,
+    "thirdParty": 1649693,
+    "thirdPartyCount": 3
+  },
+  "run": {
+    "number": 3,
+    "total": 3
+  },
+  "sidequests": {
+    "-weight.total": 3,
+    "+weight.total": 13,
+    "-weight.document": 1,
+    "+weight.document": 15,
+    "-weight.script": 7,
+    "+weight.script": 9,
+    "-weight.image": 1,
+    "+weight.image": 15,
+    "-weight.font": 3,
+    "+weight.font": 11,
+    "+weight.fontCount": 7,
+    "-timeToFirstByte": 2,
+    "-totalBlockingTime": 4,
+    "-largestContentfulPaint": 7
+  },
+  "axe": {
+    "passes": 29,
+    "violations": 5
+  }
+}

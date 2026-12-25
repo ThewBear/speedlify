@@ -1,0 +1,66 @@
+{
+  "url": "https://remix.run/",
+  "requestedUrl": "https://remix.run/",
+  "timestamp": 1798157143286,
+  "ranks": {
+    "hundos": 14,
+    "performance": 15,
+    "accessibility": 9,
+    "cumulative": 14
+  },
+  "lighthouse": {
+    "version": "11.7.1",
+    "performance": 0.58,
+    "accessibility": 0.98,
+    "bestPractices": 0.96,
+    "seo": 1,
+    "total": 352
+  },
+  "firstContentfulPaint": 2158.3620000000005,
+  "firstMeaningfulPaint": 2158.3620000000005,
+  "speedIndex": 7362.829802424318,
+  "largestContentfulPaint": 2467.9120000000003,
+  "totalBlockingTime": 165475.5,
+  "cumulativeLayoutShift": 0,
+  "timeToInteractive": 179331.36441928102,
+  "maxPotentialFirstInputDelay": 2532,
+  "timeToFirstByte": 6.18,
+  "weight": {
+    "summary": "241 requests • 1.7 MiB",
+    "total": 1794107,
+    "image": 30631,
+    "imageCount": 10,
+    "script": 182306,
+    "scriptCount": 118,
+    "document": 28074,
+    "font": 125596,
+    "fontCount": 2,
+    "stylesheet": 5512,
+    "stylesheetCount": 3,
+    "thirdParty": 10510,
+    "thirdPartyCount": 2
+  },
+  "run": {
+    "number": 2,
+    "total": 3
+  },
+  "sidequests": {
+    "-weight.total": 13,
+    "+weight.total": 3,
+    "-weight.document": 8,
+    "+weight.document": 8,
+    "-weight.script": 5,
+    "+weight.script": 11,
+    "-weight.image": 8,
+    "+weight.image": 7,
+    "-weight.font": 9,
+    "+weight.font": 4,
+    "+weight.fontCount": 3,
+    "-timeToFirstByte": 1,
+    "-totalBlockingTime": 14,
+    "-largestContentfulPaint": 6
+  },
+  "axe": {
+    "error": "{\"name\":\"TimeoutError\"}"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "url": "https://www.zachleat.com/web/lighthouse-in-footer/",
+  "requestedUrl": "https://www.zachleat.com/web/lighthouse-in-footer/",
+  "timestamp": 1798445050708,
+  "ranks": {
+    "hundos": 8,
+    "performance": 7,
+    "accessibility": 5,
+    "cumulative": 8
+  },
+  "lighthouse": {
+    "version": "11.7.1",
+    "performance": 0.99,
+    "accessibility": 1,
+    "bestPractices": 1,
+    "seo": 0.99,
+    "total": 398
+  },
+  "firstContentfulPaint": 1178.4180000000001,
+  "firstMeaningfulPaint": 1178.4180000000001,
+  "speedIndex": 1179.7150490191761,
+  "largestContentfulPaint": 1831.8010000000004,
+  "totalBlockingTime": 9,
+  "cumulativeLayoutShift": 0.014695690561446045,
+  "timeToInteractive": 1237.4180000000001,
+  "maxPotentialFirstInputDelay": 60,
+  "timeToFirstByte": 116.664,
+  "weight": {
+    "summary": "19 requests • 148.8 KiB",
+    "total": 150545,
+    "image": 5460,
+    "imageCount": 4,
+    "script": 17131,
+    "scriptCount": 7,
+    "document": 52294,
+    "font": 71222,
+    "fontCount": 5,
+    "stylesheet": 5844,
+    "stylesheetCount": 1,
+    "thirdParty": 5516,
+    "thirdPartyCount": 3
+  },
+  "run": {
+    "number": 2,
+    "total": 3
+  },
+  "sidequests": {
+    "-weight.total": 3,
+    "+weight.total": 9,
+    "-weight.document": 8,
+    "+weight.document": 4,
+    "-weight.script": 8,
+    "+weight.script": 4,
+    "-weight.image": 3,
+    "+weight.image": 9,
+    "-weight.font": 7,
+    "+weight.font": 4,
+    "+weight.fontCount": 2,
+    "-timeToFirstByte": 4,
+    "-totalBlockingTime": 2,
+    "-largestContentfulPaint": 8
+  },
+  "axe": {
+    "passes": 2418,
+    "violations": 0
+  }
+}
